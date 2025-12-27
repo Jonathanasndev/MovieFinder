@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFinder | JASN DEV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="blob-container">
+        <div class="blob"></div>
+        <div class="blob orange"></div>
+    </div>
+<header>
+    <div class="container header-content">
+        <h1>Movie<span>Finder</span></h1>
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="O que vamos assistir hoje?">
+            <button id="search-button"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+</header>
+
+    <main class="container">
+        <h2 id="section-title">Filmes Populares</h2>
+        <div id="movies-grid" class="movies-grid">
+            </div>
+    </main>
+
+    <div id="movie-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content" id="modal-details">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
